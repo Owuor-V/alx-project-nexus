@@ -82,7 +82,6 @@ A place to:
 ---
 
 ## ✅ ProDev Tip of the Week
-> Use the first week to finalize the project idea and match with frontend partners building similar solutions!
 
 Teamwork = Great Products 👥✨
 
